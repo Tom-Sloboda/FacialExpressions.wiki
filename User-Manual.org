@@ -1,0 +1,11 @@
+** Pre-requisites
+In order to use the system, the following is required:
+1. Visual Studio 15 or newer
+2. OpenCV 3.0 or newer
+3. Dlib 18.18 or newer
+4. Boost 1.58.0 or newer
+5. CK+ dataset
+6. Windows 7 or newer
+The system might run with older versions of said software, however, that is not guaranteed.ver, that is not guaranteed.
+** Set-up
+To compile the project you will need a machine running Windows 7 or newer (/SetLayeredWindowAttributes()/ used inside the GUI class might behave differently on versions of Windows prior to 7). Additionally you will need to have Visual Studio 13 or newer (VS15 was used for the development of this project). After which you will need to set-up all of the required dependencies – OpenCV, Dlib and Boost.
